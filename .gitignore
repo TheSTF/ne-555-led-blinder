@@ -1,0 +1,14 @@
+﻿# Sauvegardes automatiques et historique interne KiCad
+.history/
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-bak
+fp-info-cache
+
+# Fichiers locaux et verrous
+*.kicad_prl
+*.lck
+~*.lck
+_autosave-*
+*.tmp
